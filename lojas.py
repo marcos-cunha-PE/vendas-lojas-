@@ -45,7 +45,7 @@ ax.grid(axis="y", linestyle="--", alpha=0.6)
 fig.tight_layout()
 
 caminho_grafico = Path(__file__).resolve().with_name("vendas_por_estado.png")
-fig.savefig(caminho_grafico, dpi=80, bbox_inches="tight")
+fig.savefig(caminho_grafico, dpi=40, bbox_inches="tight")
 print(f"\nGráfico salvo em: {caminho_grafico}")
 plt.show()
 

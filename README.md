@@ -4,9 +4,9 @@
 Análise de vendas lojas por estado 
 <p>• Uso da linguagem de programção python e suas bibliotecas</p>
 <p1>•Neste projeto foi realizado uma análise de dados da loja de roupas</p1>
-<p2>• Análise mostra o estado que vendeu mais </p2>
-<p3>•Análise mostra o estado que precisa aprimorar suas vendas e atendimento para levantar suas metas</p3>
-<p4>•Análise mostra o estado que teve o pior desempenho que merece uma atenção extra </p4>
+<p2>• Análise mostra o estado que vendeu mais SÂO PAULO </p2>
+<p3>•Análise mostra o estado que precisa aprimorar suas vendas e atendimento para levantar suas metas RECIFE e RIO DE JANEIRO</p3>
+<p4>•Análise mostra o estado que teve o pior MINAS GERAIS  desempenho que merece uma atenção extra </p4>
 
 
 
